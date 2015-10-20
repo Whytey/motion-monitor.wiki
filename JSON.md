@@ -1,5 +1,5 @@
--camera.get
--image.get(type, cameraid, timestamp, thumbnail=False, include-image=False, event)
--event.get(eventId, cameraId)
--event.list(fromTimestamp=None, toTimestamp=None, cameraIds=None)
--snapshot.get(cameraId, startTime, units, count)
+- camera.get
+- image.get(type, cameraid, timestamp, thumbnail=False, include-image=False, event)
+- event.get(eventId, cameraId)
+- event.list(fromTimestamp=None, toTimestamp=None, cameraIds=None)
+- snapshot.get(cameraId, startTime, units, count)
